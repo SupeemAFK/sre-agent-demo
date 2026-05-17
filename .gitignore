@@ -1,3 +1,6 @@
+# ADK local state
+.adk/
+
 # Environments
 .env
 .venv
